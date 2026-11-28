@@ -5,7 +5,7 @@ import java.util.Random;
 import javax.swing.*;
 
 /**
- * Flappy Face - Week 2
+ * Flappy bird - Week 2
  * The game starts and runs: background, bird, pipes, score,
  * game loop, collision detection and a game over screen.
  */
