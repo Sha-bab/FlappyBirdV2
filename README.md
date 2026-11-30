@@ -105,7 +105,7 @@ The project is developed in stages, with commits along the way.
 
 - [x] Week 1: Create the repository and the project file structure (App.java, FlappyBird.java, image files, README)
 - [x] Week 2: Game starts and runs: window opens, everything is drawn (background, bird, pipes, score), game loop, collision and game over
-- [ ] Week 3: Game states and start menu
+- [x] Week 3: Game states and start menu
 - [ ] Week 4: Soft / Hard difficulty levels
 - [ ] Week 5: Pause option and high score saved to a file
 - [ ] Week 6: Custom artwork, testing, bug fixes, final cleanup and documentation
